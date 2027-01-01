@@ -2,7 +2,7 @@ package software;
 
 /**
  * This class represents type of users in our system that can offer his playground to rent
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 
 public class Owner extends User {

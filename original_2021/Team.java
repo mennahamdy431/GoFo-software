@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 /**
  * This class represents a small list of player that be completed team when there numer is 6
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 public class Team {
 

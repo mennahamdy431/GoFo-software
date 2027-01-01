@@ -2,7 +2,7 @@ package software;
 import java.util.Scanner;
 /**
  * This class represents a regestration page for an application called GoFo
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 
 public class Rejester {

@@ -1,7 +1,7 @@
 package software;
 /**
  * This is the main class that contian personal information that player or owner can extend from it
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 public class User {
 

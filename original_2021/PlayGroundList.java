@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.List;
 /**
  * This class represents all playgrounds in our system
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 public class PlayGroundList {
 

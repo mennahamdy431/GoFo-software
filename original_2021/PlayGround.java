@@ -5,7 +5,7 @@ import java.util.*;
 
 /**
  * This class represents playground information and do some function that help in booking the playground for an application called GoFo
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 
 public class PlayGround {

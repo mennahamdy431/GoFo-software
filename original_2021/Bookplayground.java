@@ -2,7 +2,7 @@ package software;
 
 /**
  * This class represents a booking way for playground in our application GoFo
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 
 public class Bookplayground {

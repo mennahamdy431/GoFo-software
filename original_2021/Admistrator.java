@@ -2,7 +2,7 @@ package software;
 /**
  * This class represents one of functionality of a type of users
  * called  administrator for an application called GoFo
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 public class Admistrator {
 

@@ -5,7 +5,7 @@ import java.util.List;
 
 /**
  * This class represents type of users that can reserve playground from the system
- *@ author Mohamed Ali , Menna Hamedy , Sara ALaa
+ *@ author team project
  */
 public class Player extends User {
 
